@@ -1,0 +1,8 @@
+brave-bin
+qview
+r8125-dkms
+spotify
+vesktop-bin
+visual-studio-code-bin
+yay
+yay-debug
